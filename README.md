@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on optimization of ML models<br>I'm looking to collaborate on Training AI models without hefty computation needs<br>I'm looking for help with Projects<br>I'm currently learning MAchine Learning<br> 
+I'm currently working on optimization of ML models<br>I'm looking to collaborate on Training AI models without hefty computation needs<br>I'm looking for help with Projects<br>I'm currently learning Machine Learning<br> 
 
 
 ## 🌐 Socials:
